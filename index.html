@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Drashti Soni - B.Tech Student in Artificial Intelligence and Machine Learning. Portfolio website showcasing AI/ML projects, skills, achievements, and educational journey.">
+    <meta name="keywords" content="Drashti Soni, Portfolio, B.Tech, AIML, Artificial Intelligence, Machine Learning, Developer, Resume, Projects">
+    <meta name="author" content="Drashti Soni">
+    <meta property="og:title" content="Drashti Soni | AIML Student & Developer Portfolio">
+    <meta property="og:description" content="Explore the portfolio of Drashti Soni, specializing in AI & Machine Learning. View projects, skills, education, and contact details.">
+    <meta property="og:type" content="website">
+    <title>Drashti Soni | AIML Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome & Lucide Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="logo-spinner">
+                <span class="spinner-core"></span>
+            </div>
+            <div class="loading-text">
+                <span class="letter">D</span>
+                <span class="letter">S</span>
+                <span class="letter">.</span>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Blueprint Gridlines -->
+    <div class="bg-grid">
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+    </div>
+
+    <!-- Mobile Header/Navigation -->
+    <header class="mobile-header">
+        <a href="#home" class="logo">DS<span>.</span></a>
+        <button class="nav-toggle" aria-label="toggle navigation">
+            <span class="hamburger"></span>
+        </button>
+    </header>
+
+    <!-- Side Navigation Bar (Desktop & Mobile Panel) -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-top">
+            <a href="#home" class="logo">DS<span>.</span></a>
+        </div>
+        
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#home" class="nav-link active" data-sec="home"><span class="nav-num">00</span> <span class="nav-txt">HOME</span></a></li>
+                <li><a href="#about" class="nav-link" data-sec="about"><span class="nav-num">01</span> <span class="nav-txt">ABOUT</span></a></li>
+                <li><a href="#skills" class="nav-link" data-sec="skills"><span class="nav-num">02</span> <span class="nav-txt">SKILLS</span></a></li>
+                <li><a href="#projects" class="nav-link" data-sec="projects"><span class="nav-num">03</span> <span class="nav-txt">PROJECTS</span></a></li>
+                <li><a href="#education" class="nav-link" data-sec="education"><span class="nav-num">04</span> <span class="nav-txt">EDUCATION</span></a></li>
+                <li><a href="#achievements" class="nav-link" data-sec="achievements"><span class="nav-num">05</span> <span class="nav-txt">ACHIEVEMENTS</span></a></li>
+                <li><a href="#github" class="nav-link" data-sec="github"><span class="nav-num">06</span> <span class="nav-txt">GITHUB</span></a></li>
+                <li><a href="#contact" class="nav-link" data-sec="contact"><span class="nav-num">07</span> <span class="nav-txt">CONTACT</span></a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="social-links">
+                <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:sonidrashti02@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+            </div>
+            <div class="scroll-down-hint">
+                <span class="mouse-icon"><span class="mouse-wheel"></span></span>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content Wrapper -->
+    <main class="main-content">
+
+        <!-- Hero Section -->
+        <section id="home" class="section hero-section active-section">
+            <div class="section-container hero-container">
+                <div class="hero-info animate-on-scroll slide-right">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span> B.Tech Student in AIML
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="hero-greet">Hi, I'm</span>
+                        <span class="hero-name">Drashti Soni</span>
+                    </h1>
+                    <h2 class="hero-subtitle">Artificial Intelligence & Machine Learning Student</h2>
+                    <p class="hero-desc">
+                        I am a passionate B.Tech AIML student who enjoys learning new technologies, solving real-world problems through programming, and building practical software projects. I am continuously improving my technical, analytical, and communication skills while preparing for a career in Artificial Intelligence and Software Development.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="resume.html" class="btn btn-secondary" target="_blank">
+                            <span>Download Resume</span>
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual animate-on-scroll slide-left">
+                    <div class="ai-workspace-graphic">
+                        <div class="profile-img-frame">
+                            <img src="profile.jpg" alt="Drashti Soni" class="profile-img">
+                        </div>
+                        <svg class="network-svg" viewBox="0 0 500 500" width="100%" height="100%">
+                            <!-- Glow Filters -->
+                            <defs>
+                                <radialGradient id="glow-grad" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.3"/>
+                                    <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+                                </radialGradient>
+                                <filter id="glow-effect" x="-20%" y="-20%" width="140%" height="140%">
+                                    <feGaussianBlur stdDeviation="6" result="blur"/>
+                                    <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+                                </filter>
+                            </defs>
+                            
+                            <!-- Background Aura Glow -->
+                            <circle cx="250" cy="250" r="180" fill="url(#glow-grad)"></circle>
+                            
+                            <!-- Grid Orbit Rings -->
+                            <circle cx="250" cy="250" r="150" fill="none" stroke="#2563eb" stroke-opacity="0.1" stroke-dasharray="5,5" class="orbit-ring-outer"></circle>
+                            <circle cx="250" cy="250" r="100" fill="none" stroke="#8b5cf6" stroke-opacity="0.15" class="orbit-ring-middle"></circle>
+                            <circle cx="250" cy="250" r="60" fill="none" stroke="#06b6d4" stroke-opacity="0.25" stroke-dasharray="8,4" class="orbit-ring-inner"></circle>
+                            
+                            <!-- Central Core (AI Node) -->
+                            <g class="core-node" filter="url(#glow-effect)">
+                                <circle cx="250" cy="250" r="28" fill="#111827" stroke="#06B6D4" stroke-width="2"></circle>
+                                <circle cx="250" cy="250" r="15" fill="#2563EB" opacity="0.8"></circle>
+                                <path d="M245,245 L255,255 M255,245 L245,255" stroke="#FFFFFF" stroke-width="2"></path>
+                            </g>
+                            
+                            <!-- Connections / Synapses -->
+                            <g class="network-lines" stroke="rgba(6, 182, 212, 0.15)" stroke-width="1.5">
+                                <line x1="250" y1="250" x2="160" y2="170"></line>
+                                <line x1="250" y1="250" x2="340" y2="170"></line>
+                                <line x1="250" y1="250" x2="150" y2="310"></line>
+                                <line x1="250" y1="250" x2="330" y2="320"></line>
+                                <line x1="250" y1="250" x2="250" y2="100"></line>
+                                <line x1="250" y1="250" x2="250" y2="390"></line>
+                                
+                                <line x1="160" y1="170" x2="250" y2="100"></line>
+                                <line x1="340" y1="170" x2="250" y2="100"></line>
+                                <line x1="150" y1="310" x2="250" y2="390"></line>
+                                <line x1="330" y1="320" x2="250" y2="390"></line>
+                            </g>
+                            
+                            <!-- Peripheral Nodes -->
+                            <!-- Top Node -->
+                            <g class="node node-top" filter="url(#glow-effect)">
+                                <circle cx="250" cy="100" r="12" fill="#111827" stroke="#8B5CF6" stroke-width="2"></circle>
+                                <circle cx="250" cy="100" r="5" fill="#8B5CF6" class="pulse-node"></circle>
+                            </g>
+                            <!-- Top Left Node -->
+                            <g class="node node-top-left">
+                                <circle cx="160" cy="170" r="10" fill="#111827" stroke="#2563EB" stroke-width="2"></circle>
+                                <circle cx="160" cy="170" r="4" fill="#2563EB"></circle>
+                            </g>
+                            <!-- Top Right Node -->
+                            <g class="node node-top-right">
+                                <circle cx="340" cy="170" r="10" fill="#111827" stroke="#06B6D4" stroke-width="2"></circle>
+                                <circle cx="340" cy="170" r="4" fill="#06B6D4" class="pulse-node"></circle>
+                            </g>
+                            <!-- Bottom Left Node -->
+                            <g class="node node-bottom-left" filter="url(#glow-effect)">
+                                <circle cx="150" cy="310" r="12" fill="#111827" stroke="#06B6D4" stroke-width="2"></circle>
+                                <circle cx="150" cy="310" r="5" fill="#06B6D4"></circle>
+                            </g>
+                            <!-- Bottom Right Node -->
+                            <g class="node node-bottom-right">
+                                <circle cx="330" cy="320" r="10" fill="#111827" stroke="#8B5CF6" stroke-width="2"></circle>
+                                <circle cx="330" cy="320" r="4" fill="#8B5CF6"></circle>
+                            </g>
+                            <!-- Bottom Node -->
+                            <g class="node node-bottom" filter="url(#glow-effect)">
+                                <circle cx="250" cy="390" r="12" fill="#111827" stroke="#2563EB" stroke-width="2"></circle>
+                                <circle cx="250" cy="390" r="5" fill="#2563EB" class="pulse-node"></circle>
+                            </g>
+
+                            <!-- Data Stream Packets (Moving Circles) -->
+                            <circle cx="250" cy="250" r="4" fill="#06b6d4" class="packet p1"></circle>
+                            <circle cx="250" cy="250" r="4" fill="#8b5cf6" class="packet p2"></circle>
+                            <circle cx="250" cy="250" r="4" fill="#2563eb" class="packet p3"></circle>
+                        </svg>
+                        
+                        <!-- Floaters (Icons showing AIML skills) -->
+                        <div class="floater fl-1"><i class="fa-brands fa-python"></i></div>
+                        <div class="floater fl-2"><i class="fa-solid fa-brain"></i></div>
+                        <div class="floater fl-3"><i class="fa-solid fa-code"></i></div>
+                        <div class="floater fl-4"><i class="fa-solid fa-database"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-num">01 //</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text animate-on-scroll slide-right">
+                        <p class="lead-text">
+                            I am currently pursuing my B.Tech degree in Artificial Intelligence and Machine Learning. I enjoy programming, problem-solving, and exploring emerging technologies.
+                        </p>
+                        <p>
+                            My objective is to become a skilled AI Engineer and Software Developer by continuously learning, building projects, and gaining practical experience. I enjoy teamwork, communication, and adapting to new challenges.
+                        </p>
+                        <div class="personal-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Name</span>
+                                <span class="detail-val">Drashti Soni</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Course</span>
+                                <span class="detail-val">B.Tech (Specializing in AIML)</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Year</span>
+                                <span class="detail-val">Second Year</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Location</span>
+                                <span class="detail-val">Ujjain, India</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-illustration animate-on-scroll slide-left">
+                        <div class="about-card-glass">
+                            <div class="glass-header">
+                                <span class="circle-btn red"></span>
+                                <span class="circle-btn yellow"></span>
+                                <span class="circle-btn green"></span>
+                                <span class="card-title-text">drashti_soni.py</span>
+                            </div>
+                            <div class="glass-body">
+<pre><code><span class="code-keyword">class</span> <span class="code-class">AIEngineer</span>:
+    <span class="code-keyword">def</span> <span class="code-func">__init__</span>(self):
+        self.name = <span class="code-str">"Drashti Soni"</span>
+        self.role = <span class="code-str">"Student & Creator"</span>
+        self.focus = [<span class="code-str">"AI"</span>, <span class="code-str">"ML"</span>, <span class="code-str">"Dev"</span>]
+        
+    <span class="code-keyword">def</span> <span class="code-func">get_passion</span>(self):
+        <span class="code-keyword">return</span> <span class="code-str">"Learning, Building & Growing"</span>
+
+    <span class="code-keyword">def</span> <span class="code-func">ready_for_internship</span>(self):
+        <span class="code-keyword">return</span> <span class="code-keyword">True</span>
+
+<span class="code-keyword">if</span> __name__ == <span class="code-str">"__main__"</span>:
+    drashti = AIEngineer()
+    print(drashti.get_passion())
+</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-num">02 //</span>
+                    <h2 class="section-title">My Skills</h2>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Programming Skills -->
+                    <div class="skill-category-card animate-on-scroll slide-up">
+                        <div class="category-icon-header">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Programming</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-python" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">C Programming</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-c" style="width: 75%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML5 / CSS3</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-html" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">JavaScript <small>(Learning)</small></span>
+                                    <span class="skill-percent">50%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-js" style="width: 50%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">SQL <small>(Basic)</small></span>
+                                    <span class="skill-percent">55%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-sql" style="width: 55%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tools / Software -->
+                    <div class="skill-category-card animate-on-scroll slide-up" style="animation-delay: 0.1s;">
+                        <div class="category-icon-header">
+                            <i class="fa-solid fa-toolbox"></i>
+                            <h3>Tools & Systems</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">VS Code</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-vscode" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Git</span>
+                                    <span class="skill-percent">70%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-git" style="width: 70%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">GitHub</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-github" style="width: 75%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Microsoft Office</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-msoffice" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">WPS Office</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-wpsoffice" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Soft Skills -->
+                    <div class="skill-category-card animate-on-scroll slide-up" style="animation-delay: 0.2s;">
+                        <div class="category-icon-header">
+                            <i class="fa-solid fa-users"></i>
+                            <h3>Soft Skills</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Problem Solving</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-problem" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Teamwork & Collaboration</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-team" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Communication</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-comm" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Leadership</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-lead" style="width: 75%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Time Management / Learning</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-time" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-num">03 //</span>
+                    <h2 class="section-title">My Projects</h2>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card animate-on-scroll slide-up">
+                        <div class="project-card-header">
+                            <span class="project-tag">System Design</span>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" aria-label="Github Repo"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">Airline Reservation System</h3>
+                        <p class="project-card-desc">
+                            Designed a complete software system with Use Case Diagram, Class Diagram, and Sequence Diagram for efficient airline booking and reservation management.
+                        </p>
+                        <div class="project-tech-list">
+                            <span>System Design</span>
+                            <span>UML</span>
+                            <span>Software Architecture</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="project-card animate-on-scroll slide-up" style="animation-delay: 0.1s;">
+                        <div class="project-card-header">
+                            <span class="project-tag">Python App</span>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" aria-label="Github Repo"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">Simple Calculator</h3>
+                        <p class="project-card-desc">
+                            Built using Python functions to perform arithmetic operations with clean program structure, handling error checks and active session loops.
+                        </p>
+                        <div class="project-tech-list">
+                            <span>Python</span>
+                            <span>Functions</span>
+                            <span>CLI Development</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="project-card animate-on-scroll slide-up" style="animation-delay: 0.2s;">
+                        <div class="project-card-header">
+                            <span class="project-tag">Python Game</span>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" aria-label="Github Repo"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">Number Guessing Game</h3>
+                        <p class="project-card-desc">
+                            Interactive CLI Python project demonstrating control loops, conditionals, random number generation, and user interaction mechanics.
+                        </p>
+                        <div class="project-tech-list">
+                            <span>Python</span>
+                            <span>Control Flow</span>
+                            <span>Game Logic</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 (ML Placeholder) -->
+                    <div class="project-card placeholder-card animate-on-scroll slide-up" style="animation-delay: 0.3s;">
+                        <div class="project-card-header">
+                            <span class="project-tag tag-future"><i class="fa-solid fa-microchip"></i> Future AIML Project</span>
+                        </div>
+                        <h3 class="project-card-title">AI & Machine Learning Lab</h3>
+                        <p class="project-card-desc">
+                            Space reserved for future academic and personal projects involving data analytics, machine learning classifiers, or neural network models.
+                        </p>
+                        <div class="project-tech-list">
+                            <span>Scikit-Learn</span>
+                            <span>Pandas</span>
+                            <span>Neural Nets</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-num">04 //</span>
+                    <h2 class="section-title">Education</h2>
+                </div>
+                
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item animate-on-scroll slide-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2024 – Present</div>
+                        <div class="timeline-content">
+                            <h3>B.Tech in Artificial Intelligence & Machine Learning</h3>
+                            <p class="institution">Specializing in AIML</p>
+                            <p class="details">Focusing on deep programming architectures, data analytics, structures, and fundamental algorithms behind modern Artificial Intelligence.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item animate-on-scroll slide-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Completed</div>
+                        <div class="timeline-content">
+                            <h3>Higher Secondary Certificate (Class XII)</h3>
+                            <p class="institution">Science Stream</p>
+                            <p class="details">Acquired concrete basics in physics, chemistry, and higher mathematics, paving the technical way for engineering analytics.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item animate-on-scroll slide-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Completed</div>
+                        <div class="timeline-content">
+                            <h3>Secondary School Certificate (Class X)</h3>
+                            <p class="institution">General Science & Mathematics</p>
+                            <p class="details">Scored strongly in fundamentals and built initial algorithmic logic. Active participant in school STEM clubs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-num">05 //</span>
+                    <h2 class="section-title">Achievements</h2>
+                </div>
+                
+                <div class="achievements-grid">
+                    <!-- Card 1 -->
+                    <div class="achievement-card animate-on-scroll slide-up">
+                        <div class="ach-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                        <h3>Academic Projects</h3>
+                        <p>Developed reservation architectures and interactive computational systems in Python/C during foundational semesters.</p>
+                    </div>
+                    
+                    <!-- Card 2 -->
+                    <div class="achievement-card animate-on-scroll slide-up" style="animation-delay: 0.1s;">
+                        <div class="ach-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+                        <h3>Technical Presentations</h3>
+                        <p>Presented software architectures and structural designs for evaluation in core software engineering panels.</p>
+                    </div>
+                    
+                    <!-- Card 3 -->
+                    <div class="achievement-card animate-on-scroll slide-up" style="animation-delay: 0.2s;">
+                        <div class="ach-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Workshops</h3>
+                        <p>Participated in fundamental AI programming workshops, machine learning seminars, and developer bootcamps.</p>
+                    </div>
+                    
+                    <!-- Card 4 -->
+                    <div class="achievement-card animate-on-scroll slide-up" style="animation-delay: 0.3s;">
+                        <div class="ach-icon"><i class="fa-solid fa-certificate"></i></div>
+                        <h3>Certifications</h3>
+                        <p>Undergoing certified pathways in data structures, algorithms, and computational Python methodologies.</p>
+                    </div>
+                    
+                    <!-- Card 5 -->
+                    <div class="achievement-card animate-on-scroll slide-up" style="animation-delay: 0.4s;">
+                        <div class="ach-icon"><i class="fa-solid fa-school"></i></div>
+                        <h3>College Activities</h3>
+                        <p>Active volunteer in tech cells, coordinator for science exhibition segments, and contributor to coding challenges.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GitHub Section -->
+        <section id="github" class="section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-num">06 //</span>
+                    <h2 class="section-title">GitHub Insights</h2>
+                </div>
+                
+                <div class="github-stats-container animate-on-scroll slide-up">
+                    <div class="github-profile-header">
+                        <div class="profile-info">
+                            <div class="git-avatar"><i class="fa-brands fa-github"></i></div>
+                            <div>
+                                <h3 class="git-username">drashtisoni</h3>
+                                <p class="git-status">AIML & Software Developer Student</p>
+                            </div>
+                        </div>
+                        <a href="https://github.com" target="_blank" class="btn btn-secondary visit-git-btn">
+                            <span>Visit My GitHub</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Grid statistics boxes -->
+                    <div class="github-metrics-grid">
+                        <div class="metric-box">
+                            <span class="metric-num">12+</span>
+                            <span class="metric-label">Repositories</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-num">320+</span>
+                            <span class="metric-label">Contributions</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-num">5+</span>
+                            <span class="metric-label">Starred Repos</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-num">100%</span>
+                            <span class="metric-label">Active Learning</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Contribution Heatmap Mock -->
+                    <div class="github-heatmap-card">
+                        <div class="heatmap-header">
+                            <span>Contributions in the last year</span>
+                        </div>
+                        
+                        <div class="heatmap-scroll-container">
+                            <div class="heatmap-grid" id="github-heatmap-grid">
+                                <!-- Generated Dynamically by script.js -->
+                            </div>
+                        </div>
+                        
+                        <div class="heatmap-footer">
+                            <span>Less</span>
+                            <span class="legend-color color-0"></span>
+                            <span class="legend-color color-1"></span>
+                            <span class="legend-color color-2"></span>
+                            <span class="legend-color color-3"></span>
+                            <span class="legend-color color-4"></span>
+                            <span>More</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-num">07 //</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info-panel animate-on-scroll slide-right">
+                        <h3 class="contact-pitch">Let's discuss academic initiatives, internships, and opportunities!</h3>
+                        <p class="contact-intro">
+                            Feel free to reach out. I'm actively looking for internship, mentorship, and project opportunities in software development and AIML.
+                        </p>
+                        
+                        <div class="contact-channels">
+                            <div class="channel-card">
+                                <div class="channel-icon"><i class="fa-regular fa-envelope"></i></div>
+                                <div class="channel-detail">
+                                    <span class="channel-label">Email Me</span>
+                                    <a href="mailto:sonidrashti02@gmail.com" class="channel-value">sonidrashti02@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="channel-card">
+                                <div class="channel-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="channel-detail">
+                                    <span class="channel-label">Call Me</span>
+                                    <a href="tel:+91 7000057980" class="channel-value">+91 7000057980</a>
+                                </div>
+                            </div>
+                            <div class="channel-card">
+                                <div class="channel-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="channel-detail">
+                                    <span class="channel-label">Location</span>
+                                    <span class="channel-value">Ujjain, India</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-socials">
+                            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-panel animate-on-scroll slide-left">
+                        <form id="contactForm" class="glass-form" action="#" method="POST">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form_name">Full Name</label>
+                                    <input type="text" id="form_name" name="name" required placeholder="John Doe">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form_email">Email Address</label>
+                                    <input type="email" id="form_email" name="email" required placeholder="johndoe@email.com">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form_message">Message</label>
+                                    <textarea id="form_message" name="message" rows="5" required placeholder="Hi Drashti, let's connect..."></textarea>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <span>Send Message</span>
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </button>
+                            
+                            <!-- Status Alert -->
+                            <div class="form-status" id="formStatus"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <p>&copy; 2026 Drashti Soni. All rights reserved.</p>
+                <p class="footer-tech">Designed &amp; Built with HTML, CSS, and Vanilla JavaScript</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollTopBtn" aria-label="Scroll to top">
+        <svg class="progress-circle" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Script files -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drashti Soni | Curriculum Vitae</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-dark: #f3f4f6;
+            --bg-card: #ffffff;
+            --primary: #2563eb;
+            --accent: #0284c7;
+            --text-white: #0f172a;
+            --text-gray: #475569;
+            --border-color: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-white);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.5;
+            padding: 40px 20px;
+        }
+
+        .controls-container {
+            max-width: 800px;
+            margin: 0 auto 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .btn-back {
+            color: var(--text-gray);
+            text-decoration: none;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: color 0.3s ease;
+        }
+
+        .btn-back:hover {
+            color: var(--accent);
+        }
+
+        .btn-print {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            border: none;
+            color: #ffffff;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.2);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn-print:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(6, 182, 212, 0.3);
+        }
+
+        /* Resume Page Container */
+        .resume-page {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 50px;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+        }
+
+        header {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .header-left h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: -1px;
+            line-height: 1.1;
+            margin-bottom: 5px;
+        }
+
+        .header-left h2 {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--accent);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .header-right {
+            text-align: right;
+            font-size: 0.85rem;
+            color: var(--text-gray);
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .header-right a {
+            color: var(--text-gray);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .header-right a:hover {
+            color: var(--accent);
+        }
+
+        .header-right i {
+            width: 16px;
+            text-align: center;
+            margin-right: 6px;
+            color: var(--accent);
+        }
+
+        .resume-section {
+            margin-bottom: 35px;
+        }
+
+        .resume-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--accent);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 6px;
+            margin-bottom: 15px;
+        }
+
+        p.summary-text {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            text-align: justify;
+        }
+
+        /* Experience / Education Entries */
+        .timeline-entry {
+            margin-bottom: 20px;
+        }
+        .timeline-entry:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 4px;
+        }
+
+        .entry-header h3 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--text-white);
+        }
+
+        .entry-date {
+            font-family: monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        .entry-sub {
+            font-size: 0.9rem;
+            color: var(--text-gray);
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+
+        .entry-details {
+            font-size: 0.9rem;
+            color: var(--text-gray);
+            padding-left: 15px;
+        }
+
+        .entry-details li {
+            margin-bottom: 4px;
+        }
+
+        /* Skills Layout */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .skill-col h4 {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-white);
+            margin-bottom: 10px;
+            border-left: 3px solid var(--primary);
+            padding-left: 8px;
+        }
+
+        .skill-col ul {
+            list-style: none;
+            font-size: 0.88rem;
+            color: var(--text-gray);
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        /* Achievements Layout */
+        .ach-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            font-size: 0.9rem;
+            color: var(--text-gray);
+        }
+        .ach-list li {
+            display: flex;
+            gap: 10px;
+        }
+        .ach-list i {
+            color: var(--accent);
+            margin-top: 4px;
+        }
+
+        /* Print Media Queries */
+        @media print {
+            body {
+                background-color: #ffffff;
+                color: #000000;
+                padding: 0;
+            }
+
+            .controls-container {
+                display: none;
+            }
+
+            .resume-page {
+                background-color: #ffffff;
+                border: none;
+                padding: 0;
+                box-shadow: none;
+                max-width: 100%;
+                color: #000000;
+            }
+
+            .header-left h1 {
+                color: #000000;
+            }
+
+            .header-left h2 {
+                color: #1e3a8a; /* Dark Navy print */
+            }
+
+            .header-right {
+                color: #4b5563;
+            }
+
+            .header-right i {
+                color: #1e3a8a;
+            }
+
+            .section-title {
+                color: #1e3a8a;
+                border-bottom: 1px solid #d1d5db;
+            }
+
+            p.summary-text, .entry-sub, .entry-details, .skill-col ul, .ach-list {
+                color: #1f2937;
+            }
+
+            .entry-header h3, .skill-col h4 {
+                color: #000000;
+            }
+
+            .entry-date {
+                color: #1e3a8a;
+            }
+
+            .skill-col h4 {
+                border-left-color: #1e3a8a;
+            }
+
+            .ach-list i {
+                color: #1e3a8a;
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 20px 10px;
+            }
+            .resume-page {
+                padding: 25px 15px;
+            }
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .header-right {
+                text-align: left;
+            }
+            .entry-header {
+                flex-direction: column;
+                gap: 5px;
+            }
+            .skills-container {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="controls-container">
+        <a href="index.html" class="btn-back">
+            <i class="fa-solid fa-arrow-left"></i> Back to Portfolio
+        </a>
+        <button class="btn-print" onclick="window.print()">
+            <i class="fa-solid fa-print"></i> Print / Save PDF
+        </button>
+    </div>
+
+    <div class="resume-page">
+        <!-- Header -->
+        <header>
+            <div class="header-left">
+                <h1>Drashti Soni</h1>
+                <h2>B.Tech Student | AIML Specialization</h2>
+            </div>
+            <div class="header-right">
+                <div><i class="fa-solid fa-phone"></i> +91 70000 57980</div>
+                <div><i class="fa-regular fa-envelope"></i> <a href="mailto:sonidrashti02@gmail.com">sonidrashti02@gmail.com</a></div>
+                <div><i class="fa-solid fa-location-dot"></i> Ujjain, India</div>
+                <div><i class="fa-brands fa-linkedin"></i> <a href="https://linkedin.com" target="_blank">linkedin.com/in/drashtisoni</a></div>
+                <div><i class="fa-brands fa-github"></i> <a href="https://github.com" target="_blank">github.com/drashtisoni</a></div>
+            </div>
+        </header>
+
+        <!-- Summary -->
+        <section class="resume-section">
+            <h2 class="section-title">Professional Summary</h2>
+            <p class="summary-text">
+                Passionate B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning (AIML). Enthusiastic about solving real-world challenges through analytical programming, building robust applications, and adapting to modern, emerging tech stacks. Actively looking for internships, hackathons, and developer-oriented roles.
+            </p>
+        </section>
+
+        <!-- Education -->
+        <section class="resume-section">
+            <h2 class="section-title">Education</h2>
+            
+            <div class="timeline-entry">
+                <div class="entry-header">
+                    <h3>B.Tech in Artificial Intelligence & Machine Learning</h3>
+                    <span class="entry-date">2024 - Present</span>
+                </div>
+                <div class="entry-sub">Maharashtra University of Technology</div>
+                <ul class="entry-details">
+                    <li>Currently in 2nd Year, maintaining strong foundational grades.</li>
+                    <li>Active participant in student technical chapters and lab groups.</li>
+                </ul>
+            </div>
+            
+            <div class="timeline-entry">
+                <div class="entry-header">
+                    <h3>Higher Secondary Certificate (Class XII)</h3>
+                    <span class="entry-date">Completed</span>
+                </div>
+                <div class="entry-sub">State Board of Education, Maharashtra</div>
+                <ul class="entry-details">
+                    <li>Science Stream focusing on Mathematics and Computer Applications.</li>
+                </ul>
+            </div>
+            
+            <div class="timeline-entry">
+                <div class="entry-header">
+                    <h3>Secondary School Certificate (Class X)</h3>
+                    <span class="entry-date">Completed</span>
+                </div>
+                <div class="entry-sub">State Board of Education, Maharashtra</div>
+                <ul class="entry-details">
+                    <li>General Science & Mathematics curriculum. Passed with distinction.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="resume-section">
+            <h2 class="section-title">Projects</h2>
+            
+            <div class="timeline-entry">
+                <div class="entry-header">
+                    <h3>Airline Reservation System</h3>
+                    <span class="entry-date">Academic Project</span>
+                </div>
+                <div class="entry-sub">UML Modeling & Architecture</div>
+                <ul class="entry-details">
+                    <li>Designed structural models including Use Case Diagram, Class Diagram, and Sequence Diagrams to map booking and flight databases.</li>
+                    <li>Structured object relationships to verify reservation workflows and resolve resource-allocation scheduling issues.</li>
+                </ul>
+            </div>
+            
+            <div class="timeline-entry">
+                <div class="entry-header">
+                    <h3>Simple Calculator</h3>
+                    <span class="entry-date">Personal Project</span>
+                </div>
+                <div class="entry-sub">Python Application</div>
+                <ul class="entry-details">
+                    <li>Created a modular CLI arithmetic application incorporating function callbacks and clean error check methods.</li>
+                    <li>Designed continuous operational loops for active user sessions.</li>
+                </ul>
+            </div>
+            
+            <div class="timeline-entry">
+                <div class="entry-header">
+                    <h3>Number Guessing Game</h3>
+                    <span class="entry-date">Personal Project</span>
+                </div>
+                <div class="entry-sub">Python CLI Utility</div>
+                <ul class="entry-details">
+                    <li>Implemented loops, conditionals, and random number modules to build a interactive console game.</li>
+                    <li>Optimized game difficulty states based on analytical steps.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="resume-section">
+            <h2 class="section-title">Technical & Soft Skills</h2>
+            <div class="skills-container">
+                <div class="skill-col">
+                    <h4>Languages</h4>
+                    <ul>
+                        <li>Python</li>
+                        <li>C Programming</li>
+                        <li>HTML5 / CSS3</li>
+                        <li>JavaScript (Learning)</li>
+                        <li>SQL (Basic)</li>
+                    </ul>
+                </div>
+                <div class="skill-col">
+                    <h4>Tools / Systems</h4>
+                    <ul>
+                        <li>Git & GitHub</li>
+                        <li>VS Code</li>
+                        <li>Microsoft Office</li>
+                        <li>WPS Office</li>
+                    </ul>
+                </div>
+                <div class="skill-col">
+                    <h4>Soft Skills</h4>
+                    <ul>
+                        <li>Problem Solving</li>
+                        <li>Teamwork / Leadership</li>
+                        <li>Communication</li>
+                        <li>Time Management</li>
+                        <li>Quick Learning</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements -->
+        <section class="resume-section">
+            <h2 class="section-title">Key Achievements</h2>
+            <ul class="ach-list">
+                <li><i class="fa-solid fa-trophy"></i> Maintained high grades in core engineering computational models and laboratory modules.</li>
+                <li><i class="fa-solid fa-trophy"></i> Successfully modeled booking systems and software logic designs for academic projects.</li>
+                <li><i class="fa-solid fa-trophy"></i> Participated in multiple institute technical presentations and state level science exhibits.</li>
+                <li><i class="fa-solid fa-trophy"></i> Volunteered as a technical event coordinator and program manager in college events.</li>
+            </ul>
+        </section>
+    </div>
+
+</body>
+</html>
